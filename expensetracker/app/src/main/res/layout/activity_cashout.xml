@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".cashout">
+
+    <LinearLayout
+        android:id="@+id/linearLayout2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/appColor"
+            android:orientation="horizontal"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/Textview"
+                android:layout_width="214dp"
+                android:layout_height="37dp"
+                android:layout_centerInParent="true"
+                android:text="Cash Out"
+                android:textSize="20dp"
+                android:textStyle="bold"></TextView>
+        </RelativeLayout>
+
+    </LinearLayout>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/imageView"
+            android:layout_width="37dp"
+            android:layout_height="42dp"
+            android:layout_above="@+id/imageView3"
+            android:layout_marginBottom="-2dp"
+            android:src="@drawable/ic_categories">
+
+        </ImageView>
+
+        <ImageView
+            android:id="@+id/imageView3"
+            android:layout_width="36dp"
+            android:layout_height="51dp"
+            android:layout_alignParentBottom="true"
+            android:layout_marginBottom="530dp"
+            android:src="@drawable/ic_amount">
+
+        </ImageView>
+
+        <ImageView
+            android:layout_width="44dp"
+            android:layout_height="wrap_content"
+            android:src="@drawable/ic_arrow_back_ios_24">
+
+        </ImageView>
+
+        <ImageView
+            android:id="@+id/imageView2"
+            android:layout_width="33dp"
+            android:layout_height="42dp"
+            android:layout_alignParentBottom="true"
+            android:layout_marginBottom="488dp"
+            android:src="@drawable/ic_calendar" />
+
+        <ImageView
+            android:id="@+id/imageView4"
+            android:layout_width="33dp"
+            android:layout_height="42dp"
+            android:layout_alignParentBottom="true"
+            android:layout_marginBottom="433dp"
+            android:src="@drawable/ic_notes" />
+
+        <EditText
+            android:id="@+id/editTextNumber"
+            android:layout_width="323dp"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="123dp"
+            android:layout_marginEnd="20dp"
+            android:ems="10"
+            android:hint="enter amount                                   INR"
+            android:inputType="number" />
+
+        <EditText
+            android:id="@+id/editTextNumberSigned"
+            android:layout_width="307dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/editTextNumber"
+            android:layout_alignStart="@+id/imageView2"
+            android:layout_alignParentEnd="true"
+            android:layout_marginStart="44dp"
+            android:layout_marginTop="5dp"
+            android:layout_marginEnd="28dp"
+            android:ems="10"
+            android:hint="Today"
+            android:inputType="numberSigned" />
+
+        <EditText
+            android:id="@+id/editTextText4"
+            android:layout_width="323dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/editTextNumberSigned"
+            android:layout_alignParentEnd="true"
+            android:layout_marginStart="11dp"
+            android:layout_marginTop="7dp"
+            android:layout_marginEnd="28dp"
+            android:layout_marginBottom="185dp"
+            android:layout_toEndOf="@+id/imageView4"
+            android:ems="10"
+            android:inputType="text"
+            android:text="Write a note (optional)" />
+
+        <EditText
+            android:id="@+id/editTextText5"
+            android:layout_width="302dp"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentEnd="true"
+            android:layout_marginStart="7dp"
+            android:layout_marginTop="78dp"
+            android:layout_marginEnd="34dp"
+            android:layout_toEndOf="@+id/imageView"
+            android:ems="10"
+            android:inputType="text"
+            android:text="Select Category" />
+
+        <Button
+            android:id="@+id/button3"
+            android:layout_width="187dp"
+            android:layout_height="67dp"
+            android:layout_below="@+id/editTextText4"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentBottom="true"
+            android:layout_marginStart="110dp"
+            android:layout_marginTop="337dp"
+            android:layout_marginEnd="130dp"
+            android:layout_marginBottom="56dp"
+            android:text="Button" />
+
+    </RelativeLayout>
+
+
+</RelativeLayout>

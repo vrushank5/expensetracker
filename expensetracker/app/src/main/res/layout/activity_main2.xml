@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".LoginActivity">
+
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="257dp"
+        android:src="@drawable/ic_login">
+
+    </ImageView>
+
+   <androidx.cardview.widget.CardView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true">
+
+       <LinearLayout
+           android:layout_width="match_parent"
+           android:layout_height="472dp"
+           android:orientation="vertical"
+           android:padding="28dp">
+
+           <TextView
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content"
+               android:text="Login"
+               android:textSize="32sp"
+               android:textStyle="bold" />
+
+           <TextView
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content"
+               android:alpha="0.7"
+               android:text="please sign in to continue." />
+
+           <View
+               android:layout_width="wrap_content"
+               android:layout_height="30dp" />
+
+           <EditText
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content"
+               android:drawableStart="@drawable/ic_person_24"
+               android:hint="email"
+               android:drawablePadding="8dp"
+               android:id="@+id/edt_email"
+               android:inputType="textEmailAddress" />
+
+           <View
+               android:layout_width="wrap_content"
+               android:layout_height="20dp" />
+
+           <EditText
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content"
+               android:drawableStart="@drawable/ic_lock_outline_24"
+               android:hint="password"
+               android:drawablePadding="8dp"
+               android:id="@+id/edtPassword"
+               android:inputType="textPassword" />
+
+           <RelativeLayout
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content"
+               android:layout_marginTop="8dp"
+               android:layout_marginBottom="8dp">
+
+               <CheckBox
+                   android:layout_width="wrap_content"
+                   android:layout_height="wrap_content"
+                   android:layout_centerVertical="true"
+                   android:alpha="0.7"
+                   android:id="@+id/chk_remember"
+                   android:text="Remember me " />
+
+           </RelativeLayout>
+
+           <View
+               android:layout_width="wrap_content"
+               android:layout_height="10dp" />
+
+           <Button
+               android:id="@+id/button"
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content"
+               android:layout_gravity="center"
+               android:text="Sign in" />
+
+           <View
+               android:layout_width="wrap_content"
+               android:layout_height="10dp" />
+
+           <TextView
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content"
+               android:layout_gravity="center"
+               android:alpha="0.8"
+               android:text="Don't have account?" />
+
+           <View
+               android:layout_width="wrap_content"
+               android:layout_height="10dp" />
+
+           <TextView
+               android:id="@+id/go_signup_screen"
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content"
+               android:layout_gravity="center"
+               android:text="Sign up"
+               android:textStyle="bold" />
+       </LinearLayout>
+       </androidx.cardview.widget.CardView>
+</RelativeLayout>

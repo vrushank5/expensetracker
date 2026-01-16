@@ -1,0 +1,16 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_record"
+        android:icon="@drawable/ic_record"
+        android:title="Record" />
+
+    <item
+        android:id="@+id/menu_empty"
+        android:title="" />
+
+    <item
+        android:id="@+id/menu_reports"
+        android:icon="@drawable/ic_report"
+        android:title="Report" />
+</menu>
